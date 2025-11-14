@@ -1,8 +1,8 @@
 ### Hi :wave: I'm Kuldeep Kumar
 
-![Kuldeep-Kumar-Sharma github stats](https://github-readme-stats.vercel.app/api?username=kuldeep-kumar-sharma\&rank_icon=github\&bg_color=30,e96443,904e95\&title_color=fff\&text_color=fff)
+![kuldeepKumar94 github stats](https://github-readme-stats.vercel.app/api?username=kuldeepKumar94\&rank_icon=github\&bg_color=30,e96443,904e95\&title_color=fff\&text_color=fff)
 
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kuldeep-Kumar-Sharma&layout=compact&langs_count=8&hide=c,objective-c,swift,shell&hide_progress=true)
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeepKumar94&layout=compact&langs_count=8&hide=c,objective-c,swift,shell&hide_progress=true)
 
 <hr>
 
@@ -27,7 +27,7 @@
   <summary>:zap: Top Langs :man_technologist: </summary>
  
 ### Stats
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kuldeep-Kumar-Sharma&layout=compact&langs_count=8&hide=c,objective-c,swift,shell&hide_progress=true)
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kuldeepKumar94&layout=compact&langs_count=8&hide=c,objective-c,swift,shell&hide_progress=true)
 </details>
 
 <!--Social Channel-->
@@ -43,7 +43,7 @@
 <h3> :book: Continous Learning, 🤝 Collaborating , :thinking: Looking for ideas</h3> 
 <hr>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Kuldeep-Kumar-Sharma)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=kuldeepKumar94)](https://github.com/ryo-ma/github-profile-trophy)
 
 
 ### Support Me
