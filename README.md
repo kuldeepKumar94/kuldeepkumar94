@@ -1,27 +1,25 @@
 # Hi, I'm Kuldeep Kumar 👋
 
-**Full-Stack Engineer | React, TypeScript & C#/.NET | Applied AI**  
-Brussels, Belgium · 10+ years building enterprise web applications, APIs, and mobile experiences.
+**Full-Stack Engineer | C#/.NET | React & TypeScript**
+Brussels, Belgium · 10+ years of experience building enterprise applications.
 
-I build modern front ends with React and TypeScript and backend services with C# and .NET. My recent work includes modernizing APIs and internal tools, improving application performance, and collaborating across design, product, and engineering teams. I'm also exploring applied AI prototypes, custom agents, and AI-assisted engineering workflows.
+Full-stack engineer specialising in C#/.NET and ASP.NET Core, with React and TypeScript experience across web and mobile applications. Background includes API development and modernization for industrial, travel, rail, and telecom products, along with Azure-based delivery.
 
-## Core stack
+## Core technologies
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-**Also worked with:** Angular, React Native, Node.js, Java, Spring Boot, Kotlin, MySQL, Docker, Kubernetes, REST APIs, and GraphQL.
+**Additional experience:** Angular, React Native, Node.js, Java, Spring Boot, Kotlin, MySQL, Docker, Kubernetes, REST APIs, and GraphQL.
 
-## Current interests
+**Engineering focus:** API development and modernization, enterprise web and mobile applications, maintainable architecture, and cloud delivery.
 
-- Applied AI prototypes and AI-assisted development workflows
-- Custom AI agents and developer tooling
-- Maintainable architecture, API design, and backend modernization
+**Tools:** GitHub Copilot, Claude, Codex, and MCP.
 
 ## Find me online
 
